@@ -1,0 +1,21 @@
+name: PluginHub
+main: dev.pluginhub.PluginHub
+version: ${project.version}
+api-version: '1.13'
+description: In-game plugin browser and live installer (Modrinth).
+commands:
+  pluginhub:
+    description: Browse and install plugins without restarting.
+    aliases: [ph]
+    usage: /<command> [search <query>|install <slug>|list|enable <name>|disable <name>|reload <name>]
+    permission: pluginhub.admin
+permissions:
+  pluginhub.admin:
+    description: Install and manage plugins at runtime.
+    default: op
+  pluginhub.upload:
+    description: Upload plugin jars from your own PC through the client mod (runs code on the server!).
+    default: op
+  pluginhub.restart:
+    description: Restart the server from the client mod's popup.
+    default: op

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "pluginhub",
+  "version": "${version}",
+  "name": "PluginHub Client",
+  "description": "In-game screen for the PluginHub server plugin: browse, install and toggle server plugins live.",
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pluginhub.client.PluginHubClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

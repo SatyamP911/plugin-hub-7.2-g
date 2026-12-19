@@ -1,0 +1,30 @@
+# Only jars served from these hosts will ever be downloaded.
+allowed-hosts:
+  - cdn.modrinth.com
+
+# Loader tags used to filter Modrinth results.
+loaders: [paper, spigot, bukkit]
+
+# How many levels of required dependencies to auto-install.
+max-dependency-depth: 3
+
+# Max results shown in the GUI (max 45).
+search-limit: 45
+
+# "Add from PC" uploads from the client mod.
+# WARNING: an uploaded plugin runs with full access to this server's machine, so only allow people you fully trust.
+uploads:
+  enabled: true
+  max-size-mb: 25
+  # Optional allow-list of player names or UUIDs. Empty = anyone with the pluginhub.upload permission.
+  allowed-players: []
+
+# Search/install behaviour for plugins whose Modrinth page isn't tagged for your Minecraft version yet.
+# Many plugins work fine on newer versions before the author updates the tag. They show up in yellow in the screen.
+allow-untagged-releases: true
+
+# The "Restart server" button in the client mod's popup.
+# Uses Spigot's restart (needs a restart-script in spigot.yml for auto-start; otherwise the server just stops).
+restart:
+  enabled: true
+  countdown-seconds: 10
